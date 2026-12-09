@@ -33,10 +33,7 @@ Practice introducing yourself and presenting your work with a clear Markdown pro
 
 **Status:** Exercise and template prepared; personal customization remains. No live personal profile README has been published.
 
-## Why this does not change a personal GitHub profile
-
-GitHub displays a personal profile README only when a public repository matches the person's username and contains a nonempty root `README.md`. A file inside this team repository does not meet those requirements. No separate profile repository is created by this exercise.
-
+## Why this does not change a personal GitHub 
 ## Sources
 
 - **Primary — GitHub: profile-readme:** [Managing your profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme).
