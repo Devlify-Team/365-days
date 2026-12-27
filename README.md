@@ -46,12 +46,13 @@ Each project lives in its own zero-padded folder: `001/`, `002/`, `003/`, and so
 | [036](036/) | Gradient boosting implementation | Ensemble | Squared-error regression ensemble adds shallow trees trained on residuals, with loss history, example, and tests |
 | [037](037/) | AdaBoost classifier from scratch | Ensemble | Dependency-free binary classifier reweights misclassified examples across weighted decision stumps, with example and tests |
 | [038](038/) | k-nearest neighbors classifier and regressor | Classification and regression | Dependency-free Euclidean nearest-neighbor estimators with uniform/distance weighting, probabilities, example, and tests |
+| [039](039/) | Gaussian Naive Bayes from scratch | Classification | Dependency-free Gaussian likelihoods, class priors, log-probability normalization, variance smoothing, and tests |
 
 ## Daily continuation
 
 The existing daily schedule is set for **05:00 Africa/Lagos**. This repository does not create a second schedule or a GitHub Actions timer.
 
-Project `001` is the initial seed. Each scheduled run checks existing numbered folders and the matching workbook day, then adds the next undelivered project without repeating or overwriting earlier work. Projects through `038` have been delivered; the next project is `039`. Preserve previous work and keep this index updated.
+Project `001` is the initial seed. Each scheduled run checks existing numbered folders and the matching workbook day, then adds the next undelivered project without repeating or overwriting earlier work. Projects through `039` have been delivered; the next project is `040`. Preserve previous work and keep this index updated.
 
 ## Day 001 note
 
