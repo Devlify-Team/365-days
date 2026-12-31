@@ -50,12 +50,13 @@ Each project lives in its own zero-padded folder: `001/`, `002/`, `003/`, and so
 | [040](040/) | Support vector machine with a linear kernel | Classification | Dependency-free binary linear SVM trained on regularized hinge loss with decision scores, example, and tests |
 | [041](041/) | Multiclass classification strategies | Classification | One-vs-rest and one-vs-one decompositions with linear perceptrons, score/vote comparison, example, and tests |
 | [042](042/) | k-means clustering from scratch | Clustering | Seeded k-means++ initialization, Lloyd assignment/update steps, inertia, example, and tests |
+| [043](043/) | Hierarchical clustering from scratch | Clustering | Agglomerative clustering with single/complete/average linkage, merge history, example, and tests |
 
 ## Daily continuation
 
 The existing daily schedule is set for **05:00 Africa/Lagos**. This repository does not create a second schedule or a GitHub Actions timer.
 
-Project `001` is the initial seed. Each scheduled run checks existing numbered folders and the matching workbook day, then adds the next undelivered project without repeating or overwriting earlier work. Projects through `042` have been delivered; the next project is `043`. Preserve previous work and keep this index updated.
+Project `001` is the initial seed. Each scheduled run checks existing numbered folders and the matching workbook day, then adds the next undelivered project without repeating or overwriting earlier work. Projects through `043` have been delivered; the next project is `044`. Preserve previous work and keep this index updated.
 
 ## Day 001 note
 
